@@ -4,6 +4,13 @@ Sango is a compositional spiking neural network domain specific language that is
 
 The name Sango is inspired by the Japanese word for coral, a common habitat for pufferfish (see the [Fugu](https://github.com/sandialabs/Fugu) project), and admits the backronym Structured Abstractions for Network Group Organization.
 
+## Roadmap Note
+
+We plan to migrate the Sango repository (with some modifications) into the current Fugu repository as a Fugu 2.0 release. The current Fugu repository will be archived and made available as a legacy (Fugu 1.0) release. Once migrated, development on Fugu 2.0 will proceed on the Fugu repository, and updates to the current Sango repository will be halted.
+ - The Fugu frontend programming interface for constructing spiking neural networks will effectively be replaced (with the more modernized and streamlined methods developed in Sango/Fugu 2.0).
+ - As part of the migration process, we plan to implement and provide a selection of premade networks, as well as refactor existing (Fugu 1.0) bricks as (Fugu 2.0) networks.
+ - We also plan to implement and provide additional shared utility methods (similar to those provided in Fugu 1.0) and more refined intermediate representations to support the network compilation process onto neuromorphic hardware backends.
+
 ## Installation
 
 The Sango package requires Python 3.9 or above (for more advanced dataclass support). There are also two main dependencies that are currently required: NumPy and NetworkX. The features used by these external packages are fairly generic, so versioning should not be an issue. Installation proceeds as with any standard python package.
